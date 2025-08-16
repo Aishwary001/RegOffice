@@ -19,6 +19,7 @@ const corsOptions = {
   origin: [
     'http://localhost:3500',
     'http://localhost:3001', 
+     'https://regoffice.onrender.com/',
     'https://office-registration-sigma.vercel.app',
     'https://office-registration-frontend.vercel.app',
     'https://office-registration-frontend-*.vercel.app', // Allow preview deployments
